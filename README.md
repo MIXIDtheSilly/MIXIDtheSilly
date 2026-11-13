@@ -10,7 +10,6 @@ I'm a software engineer who builds virtual reality games (or makes projects no o
 
 ### What I'm up to:
 -  **Currently working on:** a VR game **Furrowl**.
--  **Talk to me about:** VR Game Development, Network Security, Or Yeeps Hacking lol?
 -  **Currently learning:** whatever breaks next.
 -  **Where to find me:** Discord? duh **`mixid_mbb`**
 
