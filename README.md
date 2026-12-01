@@ -6,7 +6,7 @@
 
 ---
 
-I'm a software engineer who builds virtual reality games (or makes projects no one needs).
+I'm a software engineer and a hackclubber!
 
 ### What I'm up to:
 -  **Currently working on:** a VR game **Furrowl**.
